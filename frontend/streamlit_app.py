@@ -138,11 +138,13 @@ with a:
         if not filtered:
             st.info("No cases match this filter.")
             st.stop()
+        # Streamlit retains widget values. Keep the ID and resolve the latest report on every rerun.
+        by_id = {item["case_id"]: item for item in filtered}
         selected = st.selectbox(
             "Investigate a row",
-            filtered,
-            format_func=lambda c: (
-                f"{c['transaction_id']} · Row {c['transaction']['source_row']} · {c['transaction']['merchant']}"
+            list(by_id),
+            format_func=lambda key: (
+                f"{by_id[key]['transaction_id']} · Row {by_id[key]['transaction']['source_row']} · {by_id[key]['transaction']['merchant']}"
             ),
             key="choose" + key + status,
         )
@@ -161,7 +163,7 @@ with a:
             hide_index=True,
         )
     with right:
-        c = selected
+        c = by_id[selected]
         path = "cases/" + c["case_id"]
         st.subheader(c["transaction_id"] + " · " + c["transaction"]["merchant"])
         st.caption(c["transaction"]["date"] + "   /   " + c["status"].upper())
