@@ -26,9 +26,9 @@ click==8.5.1
     #   streamlit
     #   uvicorn
 faiss-cpu==1.16.1
-    # via -r vouchertrace-ai/requirements.in
+    # via -r veriq/requirements.in
 fastapi==0.168.1
-    # via -r vouchertrace-ai/requirements.in
+    # via -r veriq/requirements.in
 filelock==4.6.1
     # via huggingface-hub
 flatbuffers==26.12.11
@@ -44,7 +44,7 @@ hf-xet==1.8.2
 httpcore==1.0.9
     # via httpx
 httpx==0.29.0
-    # via -r vouchertrace-ai/requirements.in
+    # via -r veriq/requirements.in
 huggingface-hub==0.36.2
     # via tokenizers
 idna==3.22
@@ -80,7 +80,7 @@ numpy==2.5.5
     #   streamlit
 onnxruntime==1.32.0
     # via
-    #   -r vouchertrace-ai/requirements.in
+    #   -r veriq/requirements.in
     #   pymupdf
 opentelemetry-api==1.46.1
     # via fastapi
@@ -94,7 +94,7 @@ packaging==26.4
     #   streamlit
 pandas==3.1.2
     # via
-    #   -r vouchertrace-ai/requirements.in
+    #   -r veriq/requirements.in
     #   streamlit
 pillow==13.0.0
     # via streamlit
@@ -118,7 +118,7 @@ pygments==2.21.0
     # via pytest
 pymupdf==2.2
     # via
-    #   -r vouchertrace-ai/requirements.in
+    #   -r veriq/requirements.in
     #   pymupdf-layout
     #   pymupdf4llm
 pymupdf-layout==2.2
@@ -130,14 +130,14 @@ pymupdf4llm==2.2
     #   pymupdf
     #   pymupdf-layout
 pytest==9.2.0
-    # via -r vouchertrace-ai/requirements.in
+    # via -r veriq/requirements.in
 python-dateutil==4.0.0
     # via pandas
 python-dotenv==1.2.4
-    # via -r vouchertrace-ai/requirements.in
+    # via -r veriq/requirements.in
 python-multipart==0.0.34
     # via
-    #   -r vouchertrace-ai/requirements.in
+    #   -r veriq/requirements.in
     #   streamlit
 pyyaml==6.0.5
     # via
@@ -160,11 +160,11 @@ starlette==1.10.0
     #   fastapi
     #   streamlit
 streamlit==1.68.0
-    # via -r vouchertrace-ai/requirements.in
+    # via -r veriq/requirements.in
 tabulate==0.10.0
     # via pymupdf
 tokenizers==0.21.4
-    # via -r vouchertrace-ai/requirements.in
+    # via -r veriq/requirements.in
 tqdm==4.70.2
     # via huggingface-hub
 typing-extensions==4.16.0
@@ -190,7 +190,7 @@ urllib3==2.8.1
     # via requests
 uvicorn==0.58.0
     # via
-    #   -r vouchertrace-ai/requirements.in
+    #   -r veriq/requirements.in
     #   streamlit
 websockets==17.4
     # via streamlit

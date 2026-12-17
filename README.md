@@ -1,8 +1,12 @@
-# VoucherTrace AI
+# Veriq
 
-[Open the browser demo](https://shivareddy8693.github.io/vouchertrace-ai/) · [Watch a walkthrough](https://shivareddy8693.github.io/vouchertrace-ai/demo.mp4) · [Download the synthetic batch](https://shivareddy8693.github.io/vouchertrace-ai/sample.zip)
+**Evidence-Grounded Financial Reconciliation & Policy Investigation**
 
-A finance reviewer has a $248 card charge, a matching invoice, a $218 receipt and no manager approval. VoucherTrace flags the $30 difference, finds the relevant policy passages and keeps the evidence alongside the reviewer's decision.
+GenAI · RAG · Applied AI · Backend
+
+[Open the browser demo](https://shivareddy8693.github.io/veriq/) · [Watch a walkthrough](https://shivareddy8693.github.io/veriq/demo.mp4) · [Download the synthetic batch](https://shivareddy8693.github.io/veriq/sample.zip)
+
+A finance reviewer has a $248 card charge, a matching invoice, a $218 receipt and no manager approval. Veriq flags the $30 difference, finds the relevant policy passages and keeps the evidence alongside the reviewer's decision.
 
 ![Review queue with transaction, comparison and evidence](docs/queue.png)
 
@@ -19,15 +23,15 @@ The public site runs the Python rules in a Pyodide worker with pypdf and cached 
 Use Python 3.12 and a POSIX shell.
 
 ```bash
-git clone https://github.com/shivareddy8693/vouchertrace-ai.git
-cd vouchertrace-ai
+git clone https://github.com/shivareddy8693/veriq.git
+cd veriq
 python3.12 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
 ./run.sh
 ```
 
-Open [Streamlit](http://127.0.0.1:8501) and choose **Load sample batch → Analyze batch**. The [API explorer](http://127.0.0.1:8000/docs) runs alongside it. Use **Ctrl+C** to stop both. The default database is `voucher.db`. [Streamlit screenshot](docs/streamlit.png).
+Open [Streamlit](http://127.0.0.1:8501) and choose **Load sample batch → Analyze batch**. The [API explorer](http://127.0.0.1:8000/docs) runs alongside it. Use **Ctrl+C** to stop both. The default database is `veriq.db`. [Streamlit screenshot](docs/streamlit.png).
 
 For model notes, copy `.env.example` to `.env`. Supply an OpenAI-compatible chat completions base URL ending in `/v1`, model name and API key. The server sends a structured draft and selected evidence only when you click **Generate model note**. A hosted provider may charge for requests. Keep secrets out of the browser and Git.
 

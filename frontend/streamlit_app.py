@@ -7,7 +7,7 @@ import streamlit as st
 from dotenv import load_dotenv
 
 load_dotenv()
-st.set_page_config(page_title="VoucherTrace AI", page_icon="🧾", layout="wide")
+st.set_page_config(page_title="Veriq", page_icon="🧾", layout="wide")
 st.markdown(
     """<style>.block-container{max-width:1250px;padding-top:3.5rem} h1,h2,h3{letter-spacing:-.035em}
 [data-testid=stMetric]{background:#f0f6f3;border-radius:12px;padding:14px 22px}
@@ -44,8 +44,9 @@ def start(data):
 
 
 with st.sidebar:
-    st.title("VoucherTrace AI")
-    st.caption("EXPENSE REVIEW  /  SYNTHETIC DATA")
+    st.title("Veriq")
+    st.caption("Evidence-Grounded Financial Reconciliation & Policy Investigation")
+    st.caption("Synthetic data only")
     if st.button("New batch", width="stretch", type="primary"):
         st.session_state.current = None
     if st.button("Load sample batch", width="stretch"):

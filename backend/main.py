@@ -16,7 +16,10 @@ from . import core, explain
 from .search import search
 
 load_dotenv()
-app = FastAPI(title="VoucherTrace AI")
+app = FastAPI(
+    title="Veriq",
+    description="Evidence-Grounded Financial Reconciliation & Policy Investigation",
+)
 app.add_middleware(
     CORSMiddleware,
     allow_origins=["http://localhost:8501", "http://127.0.0.1:8501"],
@@ -31,9 +34,7 @@ def now():
 
 @contextmanager
 def storage():
-    with closing(
-        sqlite3.connect(os.getenv("DATABASE", "voucher.db"), timeout=10)
-    ) as db:
+    with closing(sqlite3.connect(os.getenv("DATABASE", "veriq.db"), timeout=10)) as db:
         db.row_factory = sqlite3.Row
         db.executescript("""
     PRAGMA foreign_keys=ON;
@@ -212,6 +213,6 @@ def download(batch_id: str, fmt: Literal["csv", "json"]):
         content,
         media_type="text/csv" if fmt == "csv" else "application/json",
         headers={
-            "Content-Disposition": f'attachment; filename="vouchertrace-{batch_id}.{fmt}"'
+            "Content-Disposition": f'attachment; filename="veriq-{batch_id}.{fmt}"'
         },
     )

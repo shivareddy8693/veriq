@@ -150,7 +150,7 @@ for (const ext of ["csv", "json"])
         type: ext === "csv" ? "text/csv" : "application/json",
       }),
     );
-    link.download = "vouchertrace." + ext;
+    link.download = "veriq." + ext;
     link.click();
     setTimeout(() => URL.revokeObjectURL(link.href), 5000);
   };

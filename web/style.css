@@ -45,12 +45,6 @@ header .wrap {
   font-weight: 700;
   gap: 9px;
 }
-.logo small {
-  font-size: 12px;
-  letter-spacing: 0;
-  color: var(--green);
-  margin-left: -3px;
-}
 button,
 select,
 input,
@@ -413,7 +407,6 @@ dialog input {
   .logo {
     font-size: 17px;
   }
-  .logo small,
   header a {
     display: none;
   }
