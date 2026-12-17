@@ -1,0 +1,31 @@
+transaction_id,date,merchant,amount,currency
+TXN-1001,2026-12-10,Sample Office Supply,248.00,USD
+TXN-1002,2026-12-11,Example Catering,95.00,USD
+TXN-1003,2026-12-12,Northstar Travel,100.00,USD
+TXN-1004,2026-12-13,Birch Stationery,100.01,USD
+TXN-1005,2026-12-14,Brightline Print,200.00,USD
+TXN-1006,2026-12-15,Mesa Hardware,200.01,USD
+TXN-1007,2026-12-16,Sample Office Supply,500.00,USD
+TXN-1008,2026-12-10,Example Catering,500.01,USD
+TXN-1009,2026-12-11,Northstar Travel,501.00,USD
+TXN-1010,2026-12-12,Birch Stationery,201.00,USD
+TXN-1011,2026-12-13,Brightline Print,0.00,USD
+TXN-1012,2026-12-14,Mesa Hardware,40.00,USD
+TXN-1013,2026-12-15,Sample Office Supply,300.00,USD
+TXN-1014,2026-12-16,Example Catering,820.00,USD
+TXN-1015,2026-12-10,Northstar Travel,700.00,USD
+TXN-1016,2026-12-11,Birch Stationery,120.00,USD
+TXN-1017,2026-12-12,Brightline Print,190.00,USD
+TXN-1018,2026-12-13,Mesa Hardware,127.00,USD
+TXN-1019,2026-12-14,Sample Office Supply,50.00,USD
+TXN-1020,2026-12-15,Example Catering,999.00,USD
+TXN-1021,2026-12-16,Northstar Travel,45.00,USD
+TXN-1021,2026-12-16,Northstar Travel,45.00,USD
+TXN-1023,2026-12-11,Brightline Print,90.00,USD
+TXN-1024,2026-12-12,Mesa Hardware,155.00,USD
+TXN-1025,2026-12-13,Sample Office Supply,6.75,USD
+TXN-1026,2026-12-14,Example Catering,255.00,USD
+TXN-1027,2026-12-15,Northstar Travel,250.00,USD
+TXN-1028,2026-12-16,Birch Stationery,480.00,USD
+TXN-1029,2026-12-10,Brightline Print,505.00,USD
+TXN-1030,2026-12-11,Mesa Hardware,900.00,USD

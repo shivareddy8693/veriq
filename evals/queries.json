@@ -1,0 +1,12 @@
+{
+"Do all purchases need a receipt?":"POL-001",
+"Is documentation required even for small transactions?":"POL-001",
+"At what price do I need to include an invoice?":"POL-002",
+"Is a vendor invoice mandatory above one hundred dollars?":"POL-002",
+"When must my manager approve a purchase?":"POL-003",
+"Supervisor approval threshold":"POL-003",
+"Finance sign off for large purchases":"POL-004",
+"What is needed from the finance team over $500?":"POL-004",
+"Which tolerance is allowed between invoice and card amount?":"POL-005",
+"Receipt amount differs from amount charged":"POL-005"
+}

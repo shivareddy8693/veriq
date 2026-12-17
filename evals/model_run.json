@@ -1,0 +1,89 @@
+[
+  {
+    "transaction_id": "TXN-1001",
+    "status": 200,
+    "ms": 1185,
+    "output": {
+      "headline": "Manager approval missing for $248.00 charge",
+      "summary": "Row 2 has a $248.00 charge with a $30.00 discrepancy. The manager approval is missing.",
+      "evidence": [
+        {
+          "source_id": "POL-003",
+          "quoted_excerpt": "Manager approval: A manager approval is required when a transaction is greater than $200.00."
+        },
+        {
+          "source_id": "POL-005",
+          "quoted_excerpt": "Reconciliation: The charged amount, receipt amount and required invoice amount should agree, with tolerance no greater than $0.01."
+        }
+      ],
+      "recommended_human_checks": [
+        "Verify the receipt total against the card charge.",
+        "Request or verify the manager approval."
+      ],
+      "explanation_mode": "llm_grounded"
+    }
+  },
+  {
+    "transaction_id": "TXN-1004",
+    "status": 200,
+    "ms": 621,
+    "output": {
+      "headline": "Missing invoice for $100.01 charge",
+      "summary": "Row 5 has a $100.01 charge without the invoice required by POL-002.",
+      "evidence": [
+        {
+          "source_id": "POL-002",
+          "quoted_excerpt": "Invoices: An invoice is required when the transaction amount is greater than $100.00."
+        }
+      ],
+      "recommended_human_checks": [
+        "Request or verify the invoice."
+      ],
+      "explanation_mode": "llm_grounded"
+    }
+  },
+  {
+    "transaction_id": "TXN-1006",
+    "status": 200,
+    "ms": 631,
+    "output": {
+      "headline": "Missing manager approval for $200.01 transaction",
+      "summary": "Row 7 has a $200.01 charge without the manager approval required by POL-003.",
+      "evidence": [
+        {
+          "source_id": "POL-003",
+          "quoted_excerpt": "Manager approval: A manager approval is required when a transaction is greater than $200.00."
+        }
+      ],
+      "recommended_human_checks": [
+        "Request or verify the manager approval."
+      ],
+      "explanation_mode": "llm_grounded"
+    }
+  },
+  {
+    "transaction_id": "TXN-1008",
+    "status": 200,
+    "ms": 645,
+    "output": {
+      "headline": "Finance approval missing for $500.01 transaction",
+      "summary": "Row 9 has a $500.01 charge without the finance approval required by POL-004.",
+      "evidence": [
+        {
+          "source_id": "POL-004",
+          "quoted_excerpt": "Finance approval: A finance approval is also required when a transaction is greater than $500.00."
+        }
+      ],
+      "recommended_human_checks": [
+        "Request or verify the finance approval."
+      ],
+      "explanation_mode": "llm_grounded"
+    }
+  },
+  {
+    "transaction_id": "TXN-1009",
+    "status": 503,
+    "ms": 1050,
+    "output": null
+  }
+]

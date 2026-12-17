@@ -1,0 +1,266 @@
+{
+  "REC-TXN-1001": {
+    "transaction_id": "TXN-1001",
+    "merchant": "Sample Office Supply",
+    "date": "2026-12-10",
+    "amount": "218.00"
+  },
+  "INV-TXN-1001": {
+    "transaction_id": "TXN-1001",
+    "merchant": "Sample Office Supply",
+    "date": "2026-12-10",
+    "amount": "248.00"
+  },
+  "REC-TXN-1002": {
+    "transaction_id": "TXN-1002",
+    "merchant": "Example Catering",
+    "date": "2026-12-11",
+    "amount": "95.00"
+  },
+  "REC-TXN-1003": {
+    "transaction_id": "TXN-1003",
+    "merchant": "Northstar Travel",
+    "date": "2026-12-12",
+    "amount": "100.00"
+  },
+  "REC-TXN-1004": {
+    "transaction_id": "TXN-1004",
+    "merchant": "Birch Stationery",
+    "date": "2026-12-13",
+    "amount": "100.01"
+  },
+  "REC-TXN-1005": {
+    "transaction_id": "TXN-1005",
+    "merchant": "Brightline Print",
+    "date": "2026-12-14",
+    "amount": "200.00"
+  },
+  "INV-TXN-1005": {
+    "transaction_id": "TXN-1005",
+    "merchant": "Brightline Print",
+    "date": "2026-12-14",
+    "amount": "200.00"
+  },
+  "REC-TXN-1006": {
+    "transaction_id": "TXN-1006",
+    "merchant": "Mesa Hardware",
+    "date": "2026-12-15",
+    "amount": "200.01"
+  },
+  "INV-TXN-1006": {
+    "transaction_id": "TXN-1006",
+    "merchant": "Mesa Hardware",
+    "date": "2026-12-15",
+    "amount": "200.01"
+  },
+  "REC-TXN-1007": {
+    "transaction_id": "TXN-1007",
+    "merchant": "Sample Office Supply",
+    "date": "2026-12-16",
+    "amount": "500.00"
+  },
+  "INV-TXN-1007": {
+    "transaction_id": "TXN-1007",
+    "merchant": "Sample Office Supply",
+    "date": "2026-12-16",
+    "amount": "500.00"
+  },
+  "REC-TXN-1008": {
+    "transaction_id": "TXN-1008",
+    "merchant": "Example Catering",
+    "date": "2026-12-10",
+    "amount": "500.01"
+  },
+  "INV-TXN-1008": {
+    "transaction_id": "TXN-1008",
+    "merchant": "Example Catering",
+    "date": "2026-12-10",
+    "amount": "500.01"
+  },
+  "REC-TXN-1009": {
+    "transaction_id": "TXN-1009",
+    "merchant": "Northstar Travel",
+    "date": "2026-12-11",
+    "amount": "501.00"
+  },
+  "INV-TXN-1009": {
+    "transaction_id": "TXN-1009",
+    "merchant": "Northstar Travel",
+    "date": "2026-12-11",
+    "amount": "501.00"
+  },
+  "REC-TXN-1010": {
+    "transaction_id": "TXN-1010",
+    "merchant": "Birch Stationery",
+    "date": "2026-12-12",
+    "amount": "201.00"
+  },
+  "INV-TXN-1010": {
+    "transaction_id": "TXN-1010",
+    "merchant": "Birch Stationery",
+    "date": "2026-12-12",
+    "amount": "201.00"
+  },
+  "REC-TXN-1011": {
+    "transaction_id": "TXN-1011",
+    "merchant": "Brightline Print",
+    "date": "2026-12-13",
+    "amount": "0.00"
+  },
+  "REC-TXN-1014": {
+    "transaction_id": "TXN-1014",
+    "merchant": "Example Catering",
+    "date": "2026-12-16",
+    "amount": "820.00"
+  },
+  "INV-TXN-1014": {
+    "transaction_id": "TXN-1014",
+    "merchant": "Example Catering",
+    "date": "2026-12-16",
+    "amount": "820.00"
+  },
+  "REC-TXN-1015": {
+    "transaction_id": "TXN-1015",
+    "merchant": "Northstar Travel",
+    "date": "2026-12-10",
+    "amount": "700.00"
+  },
+  "INV-TXN-1015": {
+    "transaction_id": "TXN-1015",
+    "merchant": "Northstar Travel",
+    "date": "2026-12-10",
+    "amount": "700.00"
+  },
+  "REC-TXN-1016": {
+    "transaction_id": "TXN-1016",
+    "merchant": "Birch Stationery",
+    "date": "2026-12-11",
+    "amount": "120.01"
+  },
+  "INV-TXN-1016": {
+    "transaction_id": "TXN-1016",
+    "merchant": "Birch Stationery",
+    "date": "2026-12-11",
+    "amount": "119.99"
+  },
+  "REC-TXN-1017": {
+    "transaction_id": "TXN-1017",
+    "merchant": "Brightline Print",
+    "date": "2026-12-12",
+    "amount": "190.02"
+  },
+  "INV-TXN-1017": {
+    "transaction_id": "TXN-1017",
+    "merchant": "Brightline Print",
+    "date": "2026-12-12",
+    "amount": "190.00"
+  },
+  "REC-TXN-1018": {
+    "transaction_id": "TXN-1018",
+    "merchant": "Mesa Hardware",
+    "date": "2026-12-13",
+    "amount": "127.00"
+  },
+  "INV-TXN-1018": {
+    "transaction_id": "TXN-1018",
+    "merchant": "Mesa Hardware",
+    "date": "2026-12-13",
+    "amount": "124.00"
+  },
+  "REC-TXN-1019": {
+    "transaction_id": "TXN-1019",
+    "merchant": "Sample Office Supply",
+    "date": "2026-12-14",
+    "amount": "50.00"
+  },
+  "INV-TXN-1019": {
+    "transaction_id": "TXN-1019",
+    "merchant": "Sample Office Supply",
+    "date": "2026-12-14",
+    "amount": "52.00"
+  },
+  "INV-TXN-1020": {
+    "transaction_id": "TXN-1020",
+    "merchant": "Example Catering",
+    "date": "2026-12-15",
+    "amount": "999.00"
+  },
+  "REC-TXN-1021": {
+    "transaction_id": "TXN-1021",
+    "merchant": "Northstar Travel",
+    "date": "2026-12-16",
+    "amount": "45.00"
+  },
+  "REC-TXN-1023": {
+    "transaction_id": "TXN-1023",
+    "merchant": "Brightline Print",
+    "date": "2026-12-11",
+    "amount": "90.00"
+  },
+  "INV-TXN-1023": {
+    "transaction_id": "TXN-1023",
+    "merchant": "Brightline Print",
+    "date": "2026-12-11",
+    "amount": "90.00"
+  },
+  "REC-TXN-1024": {
+    "transaction_id": "TXN-1024",
+    "merchant": "Mesa Hardware",
+    "date": "2026-12-12",
+    "amount": "155.00"
+  },
+  "INV-TXN-1024": {
+    "transaction_id": "TXN-1024",
+    "merchant": "Mesa Hardware",
+    "date": "2026-12-12",
+    "amount": "155.00"
+  },
+  "REC-TXN-1025": {
+    "transaction_id": "TXN-1025",
+    "merchant": "Sample Office Supply",
+    "date": "2026-12-13",
+    "amount": "6.71"
+  },
+  "REC-TXN-1026": {
+    "transaction_id": "TXN-1026",
+    "merchant": "Example Catering",
+    "date": "2026-12-14",
+    "amount": "190.00"
+  },
+  "INV-TXN-1026": {
+    "transaction_id": "TXN-1026",
+    "merchant": "Example Catering",
+    "date": "2026-12-14",
+    "amount": "160.00"
+  },
+  "REC-TXN-1027": {
+    "transaction_id": "TXN-1027",
+    "merchant": "Northstar Travel",
+    "date": "2026-12-15",
+    "amount": "250.00"
+  },
+  "REC-TXN-1028": {
+    "transaction_id": "TXN-1028",
+    "merchant": "Birch Stationery",
+    "date": "2026-12-16",
+    "amount": "480.00"
+  },
+  "INV-TXN-1028": {
+    "transaction_id": "TXN-1028",
+    "merchant": "Birch Stationery",
+    "date": "2026-12-16",
+    "amount": "480.00"
+  },
+  "REC-TXN-1029": {
+    "transaction_id": "TXN-1029",
+    "merchant": "Brightline Print",
+    "date": "2026-12-10",
+    "amount": "507.00"
+  },
+  "INV-TXN-1030": {
+    "transaction_id": "TXN-1030",
+    "merchant": "Mesa Hardware",
+    "date": "2026-12-11",
+    "amount": "888.00"
+  }
+}

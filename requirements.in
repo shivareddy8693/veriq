@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+python-dotenv
+httpx
+pytest
+streamlit
+pandas
+pymupdf
+faiss-cpu
+tokenizers==0.21.4
+onnxruntime
+python-multipart
+pypdf==7.4.0

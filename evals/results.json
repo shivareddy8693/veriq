@@ -1,0 +1,69 @@
+{
+  "exact": 30,
+  "flagged": 20,
+  "codes": {
+    "AMOUNT_MISMATCH_INVOICE": {
+      "tp": 4,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "AMOUNT_MISMATCH_RECEIPT": {
+      "tp": 5,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "DUPLICATE_TRANSACTION_ID": {
+      "tp": 2,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "MISSING_FINANCE_APPROVAL": {
+      "tp": 3,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "MISSING_INVOICE": {
+      "tp": 4,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "MISSING_MANAGER_APPROVAL": {
+      "tp": 4,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "MISSING_RECEIPT": {
+      "tp": 4,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "REJECTED_FINANCE_APPROVAL": {
+      "tp": 2,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "REJECTED_MANAGER_APPROVAL": {
+      "tp": 3,
+      "precision": 1.0,
+      "recall": 1.0
+    }
+  },
+  "documents": 44,
+  "field_matches": {
+    "transaction_id": 44,
+    "merchant": 44,
+    "date": 44,
+    "amount": 44
+  },
+  "retrieval_misses": [],
+  "queries": 10,
+  "template_citations": [
+    103,
+    103
+  ],
+  "warm_ms": {
+    "n": 20,
+    "p50": 48.8,
+    "p95": 51.1
+  }
+}

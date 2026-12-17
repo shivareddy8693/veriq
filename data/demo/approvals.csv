@@ -1,0 +1,16 @@
+transaction_id,approval_role,approved,approved_at
+TXN-1007,manager,true,2026-12-16T15:45:00Z
+TXN-1008,manager,true,2026-12-10T15:45:00Z
+TXN-1009,manager,false,2026-12-11T15:45:00Z
+TXN-1009,finance,false,2026-12-11T15:45:00Z
+TXN-1010,manager,false,2026-12-12T15:45:00Z
+TXN-1014,manager,true,2026-12-16T15:45:00Z
+TXN-1014,finance,true,2026-12-16T15:45:00Z
+TXN-1020,manager,true,2026-12-15T15:45:00Z
+TXN-1020,finance,false,2026-12-15T15:45:00Z
+TXN-1026,manager,true,2026-12-14T15:45:00Z
+TXN-1027,manager,true,2026-12-15T15:45:00Z
+TXN-1028,manager,true,2026-12-16T15:45:00Z
+TXN-1029,manager,false,2026-12-10T15:45:00Z
+TXN-1030,manager,true,2026-12-11T15:45:00Z
+TXN-1030,finance,true,2026-12-11T15:45:00Z

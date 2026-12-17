@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>VoucherTrace AI · Review queue</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="data:," />
+  </head>
+  <body>
+    <header>
+      <div class="wrap flex">
+        <div class="logo">
+          <svg width="34" height="34" viewBox="0 0 36 36" fill="none">
+            <rect width="36" height="36" rx="10" fill="#13775f" />
+            <path
+              d="M10 9h16v19l-4-2-4 2-4-2-4 2zM14 17l3 3 6-6"
+              stroke="white"
+              stroke-width="2"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+            /></svg
+          >VoucherTrace <small>AI</small>
+        </div>
+        <div class="actions">
+          <a href="https://github.com/shivareddy8693/vouchertrace-ai"
+            >GitHub ↗</a
+          ><button id="upload">＋ New batch</button>
+        </div>
+      </div>
+    </header>
+    <main class="wrap">
+      <div class="flex heading">
+        <div>
+          <div class="eyebrow" id="origin">
+            SYNTHETIC DATA &nbsp; / &nbsp; SAMPLE BATCH
+          </div>
+          <h1>Reconciliation overview</h1>
+        </div>
+        <div class="actions">
+          <button class="light" id="csv">↓ CSV</button
+          ><button class="light" id="json">↓ JSON</button>
+        </div>
+      </div>
+      <div id="metrics"></div>
+      <p id="notice" role="status"></p>
+      <div class="layout">
+        <section>
+          <div class="flex">
+            <h2>Review queue</h2>
+            <span id="count"></span>
+          </div>
+          <div class="tools">
+            <input
+              id="query"
+              type="search"
+              aria-label="Search records"
+              placeholder="Search ID, merchant or finding"
+            /><select id="filter" aria-label="Status">
+              <option value="">All statuses</option>
+              <option>Open</option>
+              <option>Clean</option>
+              <option>Reviewed</option>
+              <option>Resolved</option>
+            </select>
+          </div>
+          <div class="titles">
+            <span>Transaction</span><span>Amount</span><span>Status</span>
+          </div>
+          <div id="queue">Loading…</div>
+        </section>
+        <section id="detail"></section>
+      </div>
+      <footer>
+        Human review only · Files are processed in this browser. Export changes
+        before refreshing. <button id="reset">Reload sample</button>
+      </footer>
+    </main>
+    <dialog>
+      <form id="form">
+        <div class="flex">
+          <h2>Analyze a batch</h2>
+          <button class="light" type="button" id="close">Close</button>
+        </div>
+        <p>
+          Use synthetic files only. Choose all four files from the unzipped
+          sample or follow the same templates.
+        </p>
+        <a href="sample.zip" download>Download sample files ↓</a>
+        <label for="files"
+          >transactions.csv · approvals.csv · documents.zip ·
+          expense_policy.pdf</label
+        >
+        <input
+          type="file"
+          id="files"
+          required
+          multiple
+          accept=".pdf,.zip,.csv"
+        />
+        <p id="progress" role="status"></p>
+        <button id="run">Analyze files</button>
+      </form>
+    </dialog>
+    <script src="app.js"></script>
+  </body>
+</html>
